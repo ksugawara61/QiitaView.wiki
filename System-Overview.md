@@ -8,6 +8,7 @@
 | Android OSバージョン | Android 5.0以上で動作可能です |
 | 動作保証対象 | スマートフォンのみ対象です。タブレットは対象外です |
 | 内容 | Qiitaの新着記事を表示するアプリです。 |
+| URL | https://github.com/ksugawara61/QiitaView |
 
 ## 工夫したポイント
 
