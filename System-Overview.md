@@ -25,15 +25,6 @@
 5. ビルド終了後に作成された apkファイルをAndroid端末にインストールして動作確認してください。
 ※添付の「qiitaview-release-v1.1.1.apk」ファイルでも動作確認できます。
 
-### キーストア情報
-
-| 項目 | 内容 |
-| :--- | :--- |
-| ファイル名 | katsuya.jks |
-| Key store password | bE5eBhCW |
-| Key alias | katsuya |
-| Key password | bE5eBhCW |
-
 ## セットアップ推奨環境
 
 セットアップの推奨環境は以下の通りです。
